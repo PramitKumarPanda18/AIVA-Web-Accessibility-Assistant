@@ -1011,26 +1011,4 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 ---
 
-## 🏆 Hackathon Credits
-
-**Hackathon:**
-AI Bharat Hackathon 2026
-
-**Team Name:**
-codeX_2818
-
-**Project:**
-AIVA – AI-Integrated Voice Assistant for Accessible E-Commerce
-
-**Theme:**
-AI for Communities, Access & Public Impact
-
-**Description:**
-AIVA demonstrates that Generative AI can be a force for deep, structural social good. By combining the raw reasoning power of AWS Bedrock with a frontend that deeply understands human emotion and physical limitations, we have built a platform that ensures the AI revolution leaves no citizen behind — regardless of physical ability, cognitive capacity, age, or language.
-
-**Our Vision:**
-Digital inclusion is not a feature. It is a fundamental human right. AIVA ensures that every individual, from a 20-year-old developer to an 85-year-old grandmother, can participate equally in the global digital economy.
-
----
-
-Built with ❤️ on AWS for the AI Bharat Hackathon 2026.
+Built with ❤️ on AWS.
